@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reverse-3d"
+version = "0.1.0"
+description = "Reference-guided 3D reconstruction, measurement and review tools for CAD, Blender and Godot"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{name = "Adam Steckel"}]
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+keywords = ["blender", "godot", "cad", "metrology", "mcp"]
+
+[project.urls]
+Repository = "https://github.com/SmartWorker08/reverse-3d"
+Issues = "https://github.com/SmartWorker08/reverse-3d/issues"
+
+[project.optional-dependencies]
+cad = ["build123d>=0.9", "manifold3d>=3"]
+mcp = ["mcp>=1.12,<2"]
+video = ["yt-dlp"]
+dev = ["pytest>=8", "ruff>=0.11,<1"]
+
+# Install dependencies only. The skill and sibling scripts run from the checkout.
+[tool.setuptools]
+packages = []
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

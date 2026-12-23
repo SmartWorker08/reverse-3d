@@ -1,0 +1,9 @@
+{
+  "part_name": "plate",
+  "base": {
+    "type": "rounded_box",
+    "size_mm": [120, 60, 6],
+    "corner_radius_mm": 4,
+    "center_mm": [0, 0, 3]
+  }
+}

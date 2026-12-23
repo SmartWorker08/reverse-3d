@@ -1,0 +1,6 @@
+interface:
+  display_name: "Reverse 3D (1:1 CAD + Blender + Godot)"
+  short_description: "Reconstruct any real object, vehicle, PC, or image/video 1:1 in Blender & Godot with dual visual verifiers"
+  default_prompt: "Use $reverse-3d to reverse-engineer the target 1:1: harvest web & YouTube 4K references, lock spec_lock.json, build via hybrid build123d B-Rep CAD + Blender Class-A surfacing with real 3D grooves (Einkerbungen), verify in Godot 4 with stills + turntable video, and pass two independent visual verifiers (Verifier A + Verifier B)."
+policy:
+  allow_implicit_invocation: true

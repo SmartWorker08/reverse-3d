@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible problem with a script, skill or MCP tool.
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic inputs. Remove personal paths, private URLs and credentials. Report security issues privately.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Commit or version, OS, Python, agent or MCP client and relevant Blender, Godot or CAD versions.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Include the exact command or tool arguments and smallest input. For measurement errors, give units and axes.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+      description: Include only the relevant redacted error or report fields.
+    validations:
+      required: true

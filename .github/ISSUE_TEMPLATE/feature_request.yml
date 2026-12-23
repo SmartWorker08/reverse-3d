@@ -1,0 +1,22 @@
+name: Feature request
+description: Propose a change to the modeling or review workflow.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to make or check?
+      description: Identify the step, input format and current limitation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Give an example input and the output or measurement you expect.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and tradeoffs
+      description: Mention existing workarounds, platform needs or optional dependencies.

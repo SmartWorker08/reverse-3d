@@ -1,0 +1,106 @@
+{
+  "schema_version": "reverse-3d.spec_lock.v1",
+  "asset_id": "01_target_slug_variant_year",
+  "display_name": "Exact Manufacturer Model Variant (Market / Year / Colorway)",
+  "category": "vehicle | electronics | hardware | mechanical | consumer_product | architecture",
+  "variant_lock": {
+    "manufacturer": "",
+    "model": "",
+    "trim_or_edition": "",
+    "model_year": "",
+    "market_region": "",
+    "official_colorway": "",
+    "excluded_variants": [
+      "List older model years, aftermarket mods, sibling trims, or region-specific variants that must NOT be mixed in"
+    ]
+  },
+  "coordinate_contract": {
+    "blender_unit": "meters",
+    "authoring_unit": "millimeters",
+    "forward_axis": "+X",
+    "left_axis": "+Y",
+    "up_axis": "+Z",
+    "ground_plane_z_mm": 0.0,
+    "world_origin_definition": "Exact physical datum of (0,0,0), e.g. midpoint between front/rear axle ground projections or bottom-center of chassis feet"
+  },
+  "verified_dimensions_mm": {
+    "overall_length_mm": { "value": 0.0, "tolerance_mm": 1.0, "source_id": "SRC_OEM_SPEC_01", "confidence": "VERIFIED_SPEC" },
+    "overall_width_mm": { "value": 0.0, "tolerance_mm": 1.0, "source_id": "SRC_OEM_SPEC_01", "confidence": "VERIFIED_SPEC" },
+    "overall_height_mm": { "value": 0.0, "tolerance_mm": 1.0, "source_id": "SRC_OEM_SPEC_01", "confidence": "VERIFIED_SPEC" }
+  },
+  "datum_landmarks_mm": {
+    "origin": { "xyz_mm": [0.0, 0.0, 0.0], "source_id": "SRC_OEM_SPEC_01", "notes": "Primary reference anchor" }
+  },
+  "reference_sources": [
+    {
+      "source_id": "SRC_OEM_SPEC_01",
+      "kind": "oem_spec | oem_photo | oem_360 | press_photo | youtube_frame | exploded_diagram | service_manual | reference_3d_mesh",
+      "uri": "https://...",
+      "local_path": "references/raw/...",
+      "sha256": "",
+      "resolution_px": [0, 0],
+      "exif_focal_mm_35eq": null,
+      "view_angle": "right | left | front | rear | top | bottom | three_quarter_fr | macro",
+      "is_real_photo": true,
+      "notes": ""
+    }
+  ],
+  "materials_lock": [
+    {
+      "material_id": "mat_primary_body",
+      "label": "OEM Primary Paint / Anodized Finish",
+      "srgb_hex": "#D30309",
+      "metallic": 0.0,
+      "roughness": 0.18,
+      "clearcoat": 0.85,
+      "clearcoat_roughness": 0.08,
+      "micro_relief": "none | clear_rolled | brushed | lapped_radial | carbon_twill | knurl | vinyl_grain | rubber_compound | prism",
+      "source_id": "SRC_OEM_PHOTO_01"
+    }
+  ],
+  "sub_assemblies": [
+    {
+      "assembly_id": "ASM_01_FRAME_CHASSIS",
+      "owner_role": "Builder-1",
+      "kernel": "KERNEL_CAD | KERNEL_CLASS_A | KERNEL_CURVE_RIG | KERNEL_HYBRID",
+      "parent_socket": "ROOT",
+      "parts": [
+        {
+          "part_id": "part_main_chassis",
+          "required_features_and_einkerbungen": [
+            "List every groove, recess, pocket, chamfer, vent aperture, bolt boss, and embossed mark backed by reference_sources"
+          ],
+          "evidence_refs": ["SRC_OEM_SPEC_01"],
+          "unverified_or_occluded": []
+        }
+      ]
+    }
+  ],
+  "connections_and_routing": [
+    {
+      "line_id": "LINE_01",
+      "kind": "brake_hose | coolant_hose | wiring_harness | ribbon_cable | exhaust_pipe | mechanical_linkage",
+      "start_part": "",
+      "start_port_xyz_mm": [0.0, 0.0, 0.0],
+      "end_part": "",
+      "end_port_xyz_mm": [0.0, 0.0, 0.0],
+      "intermediate_clips_xyz_mm": [],
+      "outer_diameter_mm": 0.0,
+      "min_bend_radius_mm": 0.0,
+      "evidence_refs": []
+    }
+  ],
+  "articulation_rig": [
+    {
+      "control_id": "M50_turntable_or_joint",
+      "mode": "rotate | slide | emit | visible",
+      "pivot_xyz_mm": [0.0, 0.0, 0.0],
+      "axis": [0.0, 0.0, 1.0],
+      "min_val": 0.0,
+      "max_val": 0.0,
+      "verified": false,
+      "driven_parts": [],
+      "source_id": ""
+    }
+  ]
+}

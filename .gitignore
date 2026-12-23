@@ -25,6 +25,7 @@ htmlcov/
 .mcp.json
 .claude/settings.local.json
 CODEX_TASK.md
+CODEX_TASK_VISUALS.md
 CODEX_RESULT.md
 
 # Generated reconstruction workspaces (keep the shipped references/)

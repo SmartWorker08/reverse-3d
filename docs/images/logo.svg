@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" fill="#12243a">
+  <title>reverse-3d</title>
+  <path fill="#ed521a" d="M6 23 50 1V12H72L94 23 72 34H50V45Z"/>
+  <path transform="matrix(1 .5 0 1 6 29)" fill-rule="evenodd" d="M0 0H25Q41 0 41 16Q41 27 31 30L41 49H27L17 32H13V49H0ZM13 11V21H23Q28 21 28 16T23 11Z"/>
+  <path transform="matrix(1 -.5 0 1 53 49.5)" d="M0 0H41V49H0V38H28V30H6V19H28V11H0Z"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="566" height="100" viewBox="0 0 566 100" fill="#12243a">
+  <title>reverse-3d</title>
+  <path fill="#ed521a" d="M6 23 50 1V12H72L94 23 72 34H50V45Z"/>
+  <path transform="matrix(1 .5 0 1 6 29)" fill-rule="evenodd" d="M0 0H25Q41 0 41 16Q41 27 31 30L41 49H27L17 32H13V49H0ZM13 11V21H23Q28 21 28 16T23 11Z"/>
+  <path transform="matrix(1 -.5 0 1 53 49.5)" d="M0 0H41V49H0V38H28V30H6V19H28V11H0Z"/>
+  <g transform="translate(120 34)">
+    <path id="r" d="M0 0H11V7C14 2 19-1 27-1V11C17 10 12 15 12 24V44H0Z"/>
+    <path id="e" transform="translate(32)" fill-rule="evenodd" d="M44 26H12C13 36 26 39 35 31L42 38C37 43 31 45 23 45 9 45 0 36 0 22 0 9 9-1 22-1 37-1 45 9 44 26ZM12 18H33C32 5 14 5 12 18Z"/>
+    <path transform="translate(79)" d="M0 0H13L24 31 35 0H48L30 44H18Z"/>
+    <use href="#e" x="99"/>
+    <use href="#r" x="182"/>
+    <path transform="translate(213)" d="M36 5 31 13C26 10 22 8 17 8 11 8 10 14 17 16L26 19C34 21 37 25 37 31 37 40 30 45 18 45 11 45 4 43-1 38L5 30C9 34 15 36 20 36 27 36 28 30 20 28L12 26C4 23 1 20 1 13 1 5 7-1 18-1 25-1 31 1 36 5Z"/>
+    <use href="#e" x="224"/>
+    <path transform="translate(309)" d="M0 15H24V25H0Z"/>
+    <path transform="translate(341)" fill="#ed521a" d="M2-14H43V-4L29 10C50 13 49 45 22 45 12 45 5 42-1 35L7 27C18 40 33 34 32 26 32 21 28 18 20 18H14V10L28-3H2Z"/>
+    <path transform="translate(392)" fill-rule="evenodd" d="M34-17H46V44H34V39C31 43 26 45 20 45 9 45 0 36 0 22S9-1 20-1C26-1 31 1 34 5ZM12 22C12 39 35 39 35 22S12 5 12 22Z"/>
+  </g>
+</svg>

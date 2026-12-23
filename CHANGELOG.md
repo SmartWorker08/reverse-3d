@@ -4,6 +4,7 @@
 
 ### Added
 
+- Light and dark reverse-3d logos and a README gallery of Blender renders, including an exploded Mac mini view.
 - Reference-driven reconstruction skill, modeling guides and metric specification template.
 - Python scripts for measurement, CAD, Blender assembly, materials, scene organization, Godot presentation and independent review.
 - Local stdio MCP interface, setup guides and sample CAD recipe.

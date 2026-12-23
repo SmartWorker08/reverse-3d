@@ -1,4 +1,9 @@
-# reverse-3d
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-wordmark-dark.svg">
+    <img src="docs/images/logo-wordmark.svg" width="440" alt="reverse-3d">
+  </picture>
+</h1>
 
 **From reference photos to editable models, with a record of what you measured and what you checked.**
 
@@ -15,6 +20,50 @@ reverse-3d is an agent skill and a collection of Python tools for reconstructing
 - **Review a specific revision.** Freeze copies of the model and specification, collect two verdicts, and reconcile them with the mesh and Godot reports.
 
 A modeler or agent still chooses landmarks, authors geometry and reviews discrepancies. **1:1 is a target, not a guarantee.** A single view cannot establish hidden geometry or absolute scale without additional evidence.
+
+## Gallery
+
+Each image below was rendered in Blender from a reverse-3d output. Both Mac mini views use the same model, with the assemblies separated in the second view.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/images/ducati-panigale-v4-s.webp" alt="Red Ducati sport bike seen from the front right"><br>
+      Ducati Panigale V4 S (2027) · rendered from the reverse-3d output
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/images/yamaha-yz450f.webp" alt="Blue Yamaha dirt bike showing the chain drive and spoked wheels"><br>
+      Yamaha YZ450F (2027) · rendered from the reverse-3d output
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/images/ferrari-sf-24.webp" alt="Ferrari Formula 1 car viewed from above the front wing"><br>
+      Ferrari SF-24 · rendered from the reverse-3d output
+    </td>
+    <td align="center">
+      <img src="docs/images/boeing-b-50d.webp" alt="Silver four-engine Boeing with the landing gear down"><br>
+      Boeing B-50D Superfortress · rendered from the reverse-3d output
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/images/mac-mini-m4.webp" alt="Aluminum Mac mini enclosure and front ports"><br>
+      Apple Mac mini M4 · Exterior · rendered from the reverse-3d output
+    </td>
+    <td align="center">
+      <img src="docs/images/mac-mini-m4-exploded.webp" alt="Mac mini base, shield, blower, logic board, power supply and enclosure arranged from left to right"><br>
+      Apple Mac mini M4 · Exploded view · rendered from the reverse-3d output
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary>Ducati Panigale V4 S · 360° turntable</summary>
+  <p align="center">
+    <img src="docs/images/ducati-turntable.webp" width="576" alt="A full rotation around the Ducati Panigale V4 S">
+  </p>
+</details>
 
 ## Try it without Blender or Godot
 
